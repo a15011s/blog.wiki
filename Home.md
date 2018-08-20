@@ -1,10 +1,15 @@
-
-***
-Welcome to the myblog wiki!
+## cpp
+### 指针和信用
 
 引用：& a 不占内存，和被应用的对象使用的是同一块内存
 
-指针：int * p, 正常情况下占4个字节，是一个指针变量 类型，和被指向的对象使用单独的两块内存空间
+指针：int * p, 正常情况下占4个字节，是一个指针变量 **类型**，和被指向的对象使用单独的两块内存空间
+
+### 多文件编译
+***
+*           / a.h <—- a.cpp
+  main.cpp - b.h <—- b.cpp
+*           \ c.h <—- c.cpp
 
 相应的.cpp文件 include 对应同名的.h文件。 
 
@@ -17,9 +22,5 @@ Welcome to the myblog wiki!
 * #endif
 ***
 * 头文件中使用以上代码 防止头文件重复包含
-
-*           / a.h <—- a.cpp
-  main.cpp - b.h <—- b.cpp
-*           \ c.h <—- c.cpp
 
 ***
