@@ -15,3 +15,7 @@ Welcome to the myblog wiki!
 * #endif
 ***
 * 头文件中使用以上代码 防止头文件重复包含
+
+*           / a.h <—- a.cpp
+  main.cpp - b.h <—- b.cpp
+*           \ c.h <—- c.cpp
