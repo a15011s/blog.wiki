@@ -34,3 +34,30 @@
 类和结构体
 * _**class**_ 的默认成员访问权限是 _private_
 * _**struct**_ 的默认成员访问权限是 _public_
+  
+*  **using namespace std**  
+
+使用命名空间也可以写在需要使用它的函数内部，**避免使用全局变量**，增加开销  
+  
+
+class Stock  
+{  
+  
+private:  
+                                                          
+          std::string company;                                    
+          long shares;                                            
+          double share_val;                                       
+          double total_val;                                       
+          void set_tot(){total_val = shares * share_val;}_**直接在类中实现的函数，将被定义为内联函数**_  
+public:  
+                                                         
+         void acquire(const std::string & co, long n, double per);
+         void buy(long num,double price); 
+         void sell(long num, double price);                      
+         void update(double price);
+         void show();
+ };
+  
+                            
+  
