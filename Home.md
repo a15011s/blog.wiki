@@ -49,7 +49,8 @@ private:
           long shares;                                            
           double share_val;                                       
           double total_val;                                       
-          void set_tot(){total_val = shares * share_val;}_**直接在类中实现的函数，将被定义为内联函数**_  
+          void set_tot(){total_val = shares * share_val;}
+          直接在类中实现的函数，将被定义为内联函数  
 public:  
                                                          
          void acquire(const std::string & co, long n, double per);
