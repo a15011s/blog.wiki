@@ -60,5 +60,23 @@ public:
          void show();
  };
   
-                            
+> ### 默认构造函数
+  创建对象时未提供初始值时，拿来创建类对象用  
+//like this  
+  Stock abc; //uses the default constructor
   
+//就像 int x； 这样只定义 未赋值是一样的概念  
+ 
+只有当类中**未定义** _任何默认构造函数_ 时，才允许使用 默认构造函数  
+
+推荐：初始化对象方式
+Stock::Stock()
+{
+    company_ = "no name";
+    shares_ = 0;
+    share_val_ = 0.0;
+    total_val_ = 0.0;  
+
+}
+
+
