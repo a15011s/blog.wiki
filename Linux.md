@@ -47,6 +47,9 @@ Debian系列
 
 > ## ssh云服务器相关  
 
-netstat -a -n  
+`netstat -a -n`  
 -a 显示状态  
--n 显示端口号
+-n 显示端口号  
+  
+打开telnet客户端 检测端口状态
+控制面板-->程序和功能-->打开或关闭windows 功能-->telnet 客户端
