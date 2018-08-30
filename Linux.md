@@ -26,15 +26,13 @@ undo -> u
 
 redo -> <C-r>  
 
-insert at _Next Row_ -> o  
-
-L -> h up -> j down -> k R -> l  
-
 copy -> yy  
 
-paste -> p  
+paste -> p   
 
 save&quit -> ZZ  
+
+insert at _Next Row_ -> o   
 
 to N row -> :n like :137  
 
@@ -46,8 +44,13 @@ to next {[()]} -> %
 
 to next or previous Same Word -> * #  
 
-comment注释 mutil row -> C-v , going down , I// [esc][esc]
+L -> h up -> j down -> k R -> l
 
+comment注释 mutil row -> C-v , going down , I// [esc][esc]  
+![](http://yannesposito.com/Scratch/img/blog/Learn-Vim-Progressively/rectangular-blocks.gif)
+  
+auto TAB -> C-p  
+![autoTAB](http://yannesposito.com/Scratch/img/blog/Learn-Vim-Progressively/completion.gif)
 
 ***
 *  **vi与shell切换**
