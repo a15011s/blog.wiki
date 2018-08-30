@@ -53,7 +53,8 @@ auto TAB -> C-p
 ![autoTAB](http://yannesposito.com/Scratch/img/blog/Learn-Vim-Progressively/completion.gif)
 
 ***
-*  **vi与shell切换**
+*  **vi与shell切换**  
+* **:r !**_command_  可以把shell输出的执行后的命令输出在文件中（_你右边可以打开一个文件专门用来记录log_）
 * :shell 可以在不关闭vi的情况下切换到shell命令行
 *  exit 从shell回到vi
 * ：vi + 文件名 打开文件
