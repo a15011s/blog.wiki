@@ -22,6 +22,34 @@ Debian系列
 *  **纵向**切割窗口
 * :vsp+窗口名
 ***
+undo -> u  
+
+redo -> <C-r>  
+
+insert at _Next Row_ -> o  
+
+L -> h up -> j down -> k R -> l  
+
+copy -> yy  
+
+paste -> p  
+
+save&quit -> ZZ  
+
+to N row -> :n like :137  
+
+to first row -> gg  
+
+to final row -> G  
+
+to next {[()]} -> %  
+
+to next or previous Same Word -> * #  
+
+comment注释 mutil row -> C-v , going down , I// [esc][esc]
+
+
+***
 *  **vi与shell切换**
 * :shell 可以在不关闭vi的情况下切换到shell命令行
 *  exit 从shell回到vi
