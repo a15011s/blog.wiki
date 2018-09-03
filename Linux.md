@@ -28,7 +28,7 @@ del all -> dG
 
 undo -> u  
 
-redo -> <C-r>  
+redo -> c_r  
 
 copy -> yy  
 
