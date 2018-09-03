@@ -21,7 +21,11 @@ Debian系列
 * :sp+窗口名
 *  **纵向**切割窗口
 * :vsp+窗口名
-***
+***  
+copy all -> ggyG  
+
+del all -> dG
+
 undo -> u  
 
 redo -> <C-r>  
